@@ -9,7 +9,7 @@
 部署到 GitHub Pages 后访问：
 
 ```
-https://<你的用户名>.github.io/christmas-tree-v17.6/
+https://kang543.github.io/christmas-tree-v17.6/
 ```
 
 ## 本地打开
@@ -43,7 +43,7 @@ https://<你的用户名>.github.io/christmas-tree-v17.6/
 1. 新建仓库 `christmas-tree-v17.6`
 2. 推送到 `main`
 3. Settings → Pages → Source 选 `Deploy from a branch` → `main` / `/ (root)`
-4. 等一分钟，访问 `https://<用户名>.github.io/christmas-tree-v17.6/`
+4. 等一分钟，访问 `https://kang543.github.io/christmas-tree-v17.6/`
 
 ## License
 
